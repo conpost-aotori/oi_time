@@ -1,0 +1,23 @@
+{
+  "last": "/home/runner/work/oi_time/oi_time/images/btc_profile.png:1796455681",
+  "posted_at": "2026-12-05T16:28:04.846241+09:00",
+  "last_meta": {
+    "mark": 45029.6,
+    "lookback_hours": 720.0,
+    "range_pct": 3.0,
+    "range_pct_up": 7.0,
+    "range_pct_down": 7.0,
+    "n_vol_buckets": 10,
+    "n_liqs": 66,
+    "total_vol_buy_btc": 392778.3805000007,
+    "total_vol_sell_btc": 424165.8624999993,
+    "total_liq_short_btc": 1535.4037999999998,
+    "total_liq_long_btc": 10506.528699999999,
+    "oi_total_btc": 222674.6614000001,
+    "oi_change_pct_24h": 12.857163334335079,
+    "oi_lookback_hours": 720.0,
+    "est_oi_new_btc": 2797.119299999962,
+    "est_oi_close_btc": 10500.7402,
+    "generated_at": "2026-12-05T07:27:57.725396+00:00"
+  }
+}
